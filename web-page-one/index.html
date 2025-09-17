@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>صفحه نمونه با Navbar و Carousel — Bootstrap 4</title>
+  <!-- Bootstrap 4 CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .navbar {
+      background: #222;
+      color: #fff;
+    }
+    .carousel-inner img {
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      border-radius: 0;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      padding: 40px 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <a class="navbar-brand" href="#">Logo</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navMain">
+    <ul class="navbar-nav ">
+      <li class="nav-item active"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Music</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Shows</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- CAROUSEL (full width) -->
+<div class="container-fluid p-0">
+  <section id="carouselSection">
+    <div id="mainCarousel" class="carousel slide" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#mainCarousel" data-slide-to="0" class="active"></li>
+        <li data-target="#mainCarousel" data-slide-to="1"></li>
+        <li data-target="#mainCarousel" data-slide-to="2"></li>
+      </ol>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../assets/img/music3.webp" class="d-block w-100" alt="تصویر اول">
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+            <h2 class="text-white">New York</h2>
+            <p class="text-white font-weight-light">We Love the Big Apple</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/music2.webp" class="d-block w-100" alt="تصویر دوم">
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+            <h2 class="text-white">Los Angeles</h2>
+            <p class="text-white font-weight-light">We Love the Big time</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="../assets/img/music1.webp" class="d-block w-100" alt="تصویر سوم">
+          <div class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
+            <h2 class="text-white">Chicago</h2>
+            <p class="text-white font-weight-light">Thank You Chicago!</p>
+          </div>
+        </div>
+      </div>
+      <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">قبلی</span>
+      </a>
+      <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">بعدی</span>
+      </a>
+    </div>
+  </section>
+</div>
+
+<!-- CONTENT -->
+<div class="container mt-5">
+  <div class="row">
+    <!-- Sidebar -->
+    <aside class="col-md-3 sidebar mt-5">
+      <h4>About Me</h4>
+      <p><strong>Photo of me:</strong><br>Fade Image</p>
+      <p>Some text about me in culpa qui officia deserunt mollit anim...</p>
+
+      <h4 class="mt-4">Some Links</h4>
+      <p>Lorem ipsum dolor sit ame.</p>
+      <div class="list-group">
+        <a href="#" class="list-group-item list-group-item-action active">Active</a>
+        <a href="#" class="list-group-item list-group-item-action">Link</a>
+        <a href="#" class="list-group-item list-group-item-action">Link</a>
+        <a href="#" class="list-group-item list-group-item-action disabled">Disabled</a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="col-md-9 content">
+      <h2 class="mb-4 mt-5">TITLE HEADING</h2>
+      <h5>Musics</h5>
+      <ul class="list-group mt-4 mb-5">
+        <li class="list-group-item border-top-0 border-right-0 border-left-0 border-bottom border-info">Music</li>
+        <li class="list-group-item border-top-0 border-right-0 border-left-0 border-bottom border-info">Music</li>
+        <li class="list-group-item border-top-0 border-right-0 border-left-0 border-bottom border-info">Music</li>
+        <li class="list-group-item border-0">Music</li>
+      </ul>
+
+      <h2 class="mb-3">TITLE HEADING</h2>
+      <h6>Shows, Sep 12, 2024</h6>
+      <p><strong>Fade Image</strong></p>
+      <p>Some text.</p>
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+        Vero aperiam minima, quo nemo deserunt delectus perspiciatis 
+        quaerat possimus maiores illum expedita incidunt dicta labore 
+        mollitia quae fugit repudiandae, laboriosam dolores autem quia. 
+        Doloribus vel, placeat laborum illum ipsa sed.
+      </p>
+    </main>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="d-flex flex-column justify-content-center align-items-center">
+  Footer
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
